@@ -16,6 +16,12 @@
 
 > **项目来源**：本项目是开源项目 [voxivoid/recipe-lab-sony-pmca](https://github.com/voxivoid/recipe-lab-sony-pmca)（Recipe Lab，索尼 PlayMemories 相机端胶片配方应用）的**延申伴侣工具**，在其配方格式与无线接口生态之上，补充电脑/手机端的离线暗房、配方工坊、EXIF 水印与无线传输功能。本项目为非官方延申作品，与上游作者及索尼公司无隶属关系；上游项目以 GPL-3.0 协议开源，机内应用的安装与使用请以上游仓库说明为准。
 
+## 成品下载
+
+- **Windows 桌面版**：[RecipeLab-Studio.exe](RecipeLab-Studio.exe)（免安装，双击运行）
+- **Android 伴侣版**：[RecipeLab-Studio.apk](RecipeLab-Studio.apk)
+- **离线网页版**：[web/RecipeLab-Studio.html](web/RecipeLab-Studio.html)（下载后双击在浏览器打开）
+
 ---
 
 ## 核心特性

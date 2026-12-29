@@ -700,6 +700,8 @@
 @media(max-width:860px){.phone-original{display:inline-flex;position:absolute;left:8px;bottom:8px;z-index:15;min-height:36px;padding:6px 9px;background:#101921bf;border:0;font-size:11px;touch-action:none;user-select:none}#view-studio .exif-hud{bottom:49px;max-width:calc(100% - 16px)}#view-studio.preview-focused .phone-original{bottom:8px}}
 
 .btn.is-loading{opacity:.78;pointer-events:none;cursor:wait}
+.sub-tab i{display:inline-flex;align-items:center;justify-content:center;filter:none!important}.sub-tab i svg{display:block;filter:none!important}
+@media (max-width:860px){#btnHelpModal,.desktop-kb-grid{display:none!important}}
 .cam-item.is-loading{border-color:var(--accent)!important;box-shadow:0 0 0 1px rgba(240,182,87,.45)}
 .cam-item.is-loading .cam-thumb::after{content:'⏳ 正在载入暗房…';position:absolute;inset:0;background:rgba(10,13,18,.72);color:var(--accent);font:700 12px var(--sans);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(2px)}
 .wm-layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:14px;height:100%;min-height:0;padding:12px}
@@ -783,7 +785,7 @@
 
   <div id="phoneAppMenu" class="reference-only" hidden>
     <button class="btn" id="phonePhotoFolders">照片文件夹</button><button class="btn" data-app-view="studio">暗房修图</button><button class="btn" data-app-view="camera">连接相机</button><button class="btn" data-app-view="library">配方库</button><button class="btn" data-app-view="workshop">配方工坊</button><button class="btn" data-app-view="watermark">水印导出</button>
-    <button class="btn" data-phone-action="btnRedo">重做</button><button class="btn" data-phone-action="btnResetEdit">重置调色</button><button class="btn" data-phone-action="btnSplit">分屏对比</button><button class="btn" data-phone-action="btnHistToggle">直方图开关</button><button class="btn" data-phone-action="mobilePreviewToggle">显示 / 收起预览</button><button class="btn" data-phone-action="btnHelpModal">使用指南</button>
+    <button class="btn" data-phone-action="btnRedo">重做</button><button class="btn" data-phone-action="btnResetEdit">重置调色</button><button class="btn" data-phone-action="btnSplit">分屏对比</button><button class="btn" data-phone-action="btnHistToggle">直方图开关</button><button class="btn" data-phone-action="mobilePreviewToggle">显示 / 收起预览</button>
   </div><div class="views">
     <!-- ==================== VIEW 1: DARKROOM STUDIO ==================== -->
     <section class="view active" id="view-studio">
@@ -848,13 +850,13 @@
         <!-- Controls -->
         <aside class="controls-col">
           <div class="sub-tabs">
-            <button class="sub-tab active" data-pane="pane-looks"><i>🎞</i><span>胶片</span></button>
-            <button class="sub-tab" data-pane="pane-light"><i>☀</i><span>光影</span></button>
-            <button class="sub-tab" data-pane="pane-color"><i>🎨</i><span>色彩</span></button>
-            <button class="sub-tab" data-pane="pane-portrait"><i>👤</i><span>人像</span></button>
-            <button class="sub-tab reference-only" data-pane="pane-grading"><i>◉</i><span>色轮</span></button><button class="sub-tab" data-pane="pane-fx"><i>✨</i><span>质感</span></button>
-            <button class="sub-tab" data-pane="pane-crop"><i>📐</i><span>构图</span></button>
-            <button class="sub-tab" data-pane="pane-frame"><i>🖼</i><span>导出</span></button>
+            <button class="sub-tab active" data-pane="pane-looks"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#f0b657" stroke-width="1.8" fill="rgba(240,182,87,.16)"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4" stroke="#f0b657" stroke-width="1.6" stroke-linecap="round"/></svg></i><span>胶片</span></button>
+            <button class="sub-tab" data-pane="pane-light"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><circle cx="12" cy="12" r="4.2" fill="#fbbf24" stroke="#fde68a" stroke-width="1.4"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round"/></svg></i><span>光影</span></button>
+            <button class="sub-tab" data-pane="pane-color"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M12 3.5a8.5 8.5 0 1 0 0 17h1.2a2.3 2.3 0 0 0 1.6-3.9 1.9 1.9 0 0 1 1.4-3.2h1.6A2.7 2.7 0 0 0 20.5 10.7 8.5 8.5 0 0 0 12 3.5Z" fill="rgba(167,139,250,.18)" stroke="#c4b5fd" stroke-width="1.6"/><circle cx="8.2" cy="10.2" r="1.4" fill="#f87171"/><circle cx="11.5" cy="7.5" r="1.4" fill="#fbbf24"/><circle cx="15.3" cy="8.8" r="1.4" fill="#34d399"/><circle cx="8.5" cy="14.5" r="1.4" fill="#60a5fa"/></svg></i><span>色彩</span></button>
+            <button class="sub-tab" data-pane="pane-portrait"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><circle cx="12" cy="8.2" r="3.6" fill="rgba(251,146,60,.28)" stroke="#fb923c" stroke-width="1.7"/><path d="M5 19.5c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5" stroke="#fdba74" stroke-width="1.8" stroke-linecap="round" fill="rgba(251,146,60,.14)"/></svg></i><span>人像</span></button>
+            <button class="sub-tab reference-only" data-pane="pane-grading"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><circle cx="12" cy="12" r="8" stroke="#60a5fa" stroke-width="1.7" fill="rgba(96,165,250,.12)"/><path d="M12 4a8 8 0 0 1 6.9 4" stroke="#f472b6" stroke-width="2.2" stroke-linecap="round"/><path d="M18.9 16A8 8 0 0 1 12 20" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/><path d="M5.1 16A8 8 0 0 1 5.1 8" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#f0b657"/></svg></i><span>色轮</span></button><button class="sub-tab" data-pane="pane-fx"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3Z" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="round"/><path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" fill="#fde047"/></svg></i><span>质感</span></button>
+            <button class="sub-tab" data-pane="pane-crop"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><path d="M7 3v14h14M17 21V7H3" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>构图</span></button>
+            <button class="sub-tab" data-pane="pane-frame"><i><svg viewBox="0 0 24 24" width="19" height="19" fill="none"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" stroke="#4ade80" stroke-width="1.7" fill="rgba(74,222,128,.12)"/><path d="M6.5 16l3.8-4.2 3 3.2 2.2-2.4 2.5 3.4" stroke="#86efac" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="8.8" r="1.3" fill="#fde047"/></svg></i><span>导出</span></button>
           </div>
 
           <div class="panel-scroll">
@@ -1453,7 +1455,7 @@
 <div class="modal-mask" id="helpModal">
   <div class="modal" style="max-width:520px">
     <h3>⌨ 暗房快捷键 &amp; 触屏手势指南</h3>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px 14px;font-size:12.5px;margin-bottom:12px">
+    <div class="desktop-kb-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:7px 14px;font-size:12.5px;margin-bottom:12px">
       <div><code>Ctrl + Z</code> 撤销上一步</div>
       <div><code>Ctrl + Shift + Z</code> 重做</div>
       <div><code>按住 空格</code> 实时对比原图</div>
