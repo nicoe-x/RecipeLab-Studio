@@ -1,0 +1,19 @@
+# Build outputs
+*.exe
+*.apk
+*.aab
+*.dex
+*.class
+*.p12
+*.keystore
+desktop/RecipeLab-Studio.html
+android/build/
+android/assets/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
