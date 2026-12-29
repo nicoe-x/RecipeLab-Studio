@@ -5100,9 +5100,25 @@ Minimum version required to store current data is: `+i+`.
     this.setAttribute('aria-expanded', String(expanded));
     this.textContent = expanded ? '收起分类 −' : '展开分类 ＋';
   });
-  $('phoneMenuToggle').addEventListener('click', function() {
+  $('phoneMenuToggle').addEventListener('click', function(e) {
+    e.stopPropagation();
     $('phoneAppMenu').hidden = !$('phoneAppMenu').hidden;
     this.setAttribute('aria-expanded', String(!$('phoneAppMenu').hidden));
+  });
+  document.addEventListener('click', function(e) {
+    var m = $('phoneAppMenu');
+    if (!m || m.hidden) return;
+    if (m.contains(e.target) || $('phoneMenuToggle').contains(e.target)) return;
+    m.hidden = true;
+    $('phoneMenuToggle').setAttribute('aria-expanded', 'false');
+    e.stopPropagation();
+    e.preventDefault();
+  }, true);
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && $('phoneAppMenu') && !$('phoneAppMenu').hidden) {
+      $('phoneAppMenu').hidden = true;
+      $('phoneMenuToggle').setAttribute('aria-expanded', 'false');
+    }
   });
   $('phoneOriginal').addEventListener('pointerdown', function(e) {e.stopPropagation(); this.setPointerCapture(e.pointerId); setHold(true);});
   ['pointerup','pointercancel','lostpointercapture'].forEach(function(name) { $('phoneOriginal').addEventListener(name, function(e) {e.stopPropagation(); setHold(false);}); });
