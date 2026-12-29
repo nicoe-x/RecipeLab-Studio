@@ -1,4 +1,6 @@
 # Build outputs
+*.exe
+*.apk
 *.aab
 *.dex
 *.class

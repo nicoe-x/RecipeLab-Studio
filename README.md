@@ -18,8 +18,8 @@
 
 ## 成品下载
 
-- **Windows 桌面版**：[RecipeLab-Studio.exe](RecipeLab-Studio.exe)（免安装，双击运行）
-- **Android 伴侣版**：[RecipeLab-Studio.apk](RecipeLab-Studio.apk)
+- **Windows 桌面版**：[RecipeLab-Studio.exe](https://github.com/nicoe-x/RecipeLab-Studio/releases/latest/download/RecipeLab-Studio.exe)（免安装，双击运行）
+- **Android 伴侣版**：[RecipeLab-Studio-Mobile.apk](https://github.com/nicoe-x/RecipeLab-Studio/releases/latest/download/RecipeLab-Studio-Mobile.apk)
 - **离线网页版**：[web/RecipeLab-Studio.html](web/RecipeLab-Studio.html)（下载后双击在浏览器打开）
 
 ---
