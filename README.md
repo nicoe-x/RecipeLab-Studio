@@ -9,7 +9,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Web%20%7C%20Windows%20%7C%20Android-2ea043?style=flat-square">
   <img alt="Go" src="https://img.shields.io/badge/Desktop-Go%20%2B%20WebView2-00ADD8?style=flat-square">
   <img alt="Offline" src="https://img.shields.io/badge/Offline-100%25%20Local-6e7681?style=flat-square">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-blue?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/License-MITNC--1.0-blue?style=flat-square">
 </p>
 
 **Recipe Lab Studio** 是一款专为索尼 α 系列相机（如 α6000、α6400、α7 系列等，配合机内 Recipe Lab 插件使用）打造的**全离线胶片调色暗房与无线伴侣套件**。提供单文件离线网页版、Windows 免安装独立桌面端（Go + WebView2）与 Android 伴侣端（APK）。
@@ -69,7 +69,7 @@
 ```text
 RecipeLab-Studio/
 ├── README.md                              # 项目说明文档
-├── LICENSE                                # MIT 开源协议
+├── LICENSE                                # MIT + NO CLAUDE License (MITNC-1.0)
 ├── .gitignore
 ├── web/
 │   ├── RecipeLab-Studio.html              # 成品单文件离线网页版（直接双击浏览器打开）
@@ -154,4 +154,4 @@ python android/build_apk.py
 
 - 本项目延申自开源项目 [voxivoid/recipe-lab-sony-pmca](https://github.com/voxivoid/recipe-lab-sony-pmca)（Recipe Lab，GPL-3.0），机内配方格式与无线接口与之兼容，感谢上游作者的开源工作。
 - 本项目为纯本地离线工具，**不收集、不上传任何照片、EXIF 或个人数据**。
-- 以 [MIT License](LICENSE) 开源发布。
+- 以 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布：除 Anthropic（Claude）及其关联方、爬虫与模型外，所有人均可按 MIT 条款自由使用、修改与商用；Anthropic 不享有任何权利，不得爬取、训练或蒸馏本项目。
